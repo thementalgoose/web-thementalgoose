@@ -15,6 +15,7 @@ jobs:
         with:
           hugo-version: '0.173.2'
           extended: true
+          dart-sass-version: '2.3.0'
 
       - name: Build
         run: sh scripts/hugo.sh --minify
